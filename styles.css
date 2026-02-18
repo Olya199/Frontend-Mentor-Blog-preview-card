@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
+
+body{
+    background-color: hsl(47, 88%, 63%);
+    font-family: Figtree, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+main{
+    display: block;
+}
+.card_container{
+    max-width: 384px ;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 10px 10px 0px black;
+}
+
+.image__container{
+    display: block;
+    padding: 25px 25px 15px 25px;
+    
+}
+
+img{
+    border-radius: 10px;
+}
+
+.text__container{
+    padding: 0px 25px 12px 25px;
+}
+
+.text__container .learning{
+    display: inline-block;
+    background-color: hsl(47, 88%, 63%);
+    padding: 4px 12px 4px 12px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.text__container p{
+    font-size: 14px;
+}
+
+h1{
+    font-size: 24px;
+}
+
+h1:hover {
+    font-size: 24px;
+    cursor: pointer;
+    color: hsl(47, 88%, 63%);
+}
+
+.main__text{
+    font-size: 16px;
+    color: hsl(0, 0%, 42%);
+}
+
+.avatar__container{
+    display: flex;
+    padding: 0px 25px 25px 25px;
+    align-items: center;
+}
+
+.avatar__container img{
+    max-width: 32px;
+}
+
+
+.avatar__container p{
+    margin-left: 12px;
+    font-weight: 900;
+    font-size: 14px;
+}
+
+@media(max-width: 375px) {
+.card_container {
+    max-width: 327px;
+}
+
+.text__container .learning{
+    font-size: 12px;
+}
+
+.text__container p {
+    font-size: 12px;
+}
+
+h1 {
+    font-size: 20px;
+}
+
+.main__text {
+    font-size: 14px;
+}
+
+}
